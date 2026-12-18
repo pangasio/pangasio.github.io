@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://pangasio.github.io/sitemap.xml
