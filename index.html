@@ -5,8 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Movimento Pangasio Italia | L’unico Pesce Etico</title>
   <meta name="description" content="Dal Mekong ai Navigli di Milano, scopri il Movimento Pangasio Italia, il manifesto in tre punti, la storia del pangasio a fumetti e le nostre ricette.">
-  <meta name="theme-color" content="#052f31">
+  <meta name="theme-color" content="#04142a">
   <link rel="canonical" href="https://pangasio.github.io/">
+  <link rel="alternate" hreflang="it" href="https://pangasio.github.io/">
+  <link rel="alternate" hreflang="en" href="https://pangasio.github.io/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://pangasio.github.io/">
   <meta property="og:url" content="https://pangasio.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="it_IT">
@@ -19,11 +22,14 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" sizes="192x192" href="favicon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="preload" href="assets/mekong.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/argento.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/profondo.webp" as="image" fetchpriority="high">
   <link rel="preload" href="assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=8">
-  <script src="script.js?v=8" defer></script>
+  <link rel="stylesheet" href="style.css?v=13">
+  <script src="script.js?v=13" defer></script>
+  <script src="costellazione.js?v=10" defer></script>
+  <script src="corrente.js?v=11" defer></script>
 </head>
 <body id="inizio">
 <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -31,73 +37,87 @@
   <defs><symbol id="pesce" viewBox="0 0 74 42"><path d="M3 25C8 14 25 6 45 14Q50 16 54 20C59 15 64 12 70 11L66 23L70 36Q61 34 54 27C43 36 21 41 6 28L3 25Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round" fill="none"/>
       <path d="M23 13Q31 7 38 6L37 12M25 14Q34 25 24 33M30 24Q41 20 52 24M35 28Q42 26 45 26M7 25Q15 26 19 23M13 26Q8 31 9 36M17 25Q15 33 18 37" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2.4"/><circle cx="17.5" cy="19.7" r="2.1" fill="currentColor"/></symbol></defs>
 </svg>
-<header class="wrap header">
-  <a class="brand" href="#inizio" aria-label="Movimento Pangasio Italia, torna all’inizio"><svg aria-hidden="true" viewBox="0 0 74 42"><use href="#pesce"/></svg>MPI</a>
+<header class="header">
+  <a class="brand" href="#inizio" aria-label="Movimento Pangasio Italia, torna all’inizio">
+    <svg aria-hidden="true" viewBox="0 0 74 42"><use href="#pesce"/></svg>
+    <span>Movimento<br>Pangasio Italia</span>
+  </a>
+  <div class="languages" role="group" aria-label="Lingua">
+    <span lang="it" aria-current="page">IT</span><a href="en.html" lang="en" hreflang="en" aria-label="English">EN</a>
+  </div>
+  <a class="outline" href="#aderisci">Entra nel banco</a>
+  <button type="button" class="hamburger" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu" hidden><span></span><span></span></button>
   <nav aria-label="Principale" id="menu">
-    <a href="#filosofia">La filosofia</a>
+    <a href="#filosofia">Filosofia</a>
     <a href="#manifesto">Manifesto</a>
-    <a href="#navigli">I Navigli</a>
+    <a href="#navigli">Navigli</a>
     <a href="#ricette">Ricette</a>
     <a href="#fondatori">Fondatori</a>
+    <a href="#aderisci">Entra nel banco</a>
   </nav>
-  <a class="button outline" href="#aderisci">Entra nel banco</a>
-  <button type="button" class="hamburger" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu" hidden><span></span><span></span></button>
 </header>
 <main id="contenuto">
   <section class="hero" aria-labelledby="titolo">
-    <div class="backdrop"><video class="film" aria-hidden="true" loop muted playsinline preload="none" poster="assets/film-pangasi.jpg" disablepictureinpicture><source src="assets/film-pangasi.mp4" type="video/mp4"></video></div>
-    <div class="wrap hero-content">
-      <div class="hero-copy">
-        <p class="eyebrow"><svg aria-hidden="true" viewBox="0 0 44 14" class="waves"><path d="M1 4q5-6 10 0t10 0t10 0t10 0M1 10q5-6 10 0t10 0t10 0t10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Movimento Pangasio Italia</p>
-        <h1 id="titolo">L’unico<br>Pesce <em>Etico.</em></h1>
-        <p class="intro">Sostenibile per vocazione, vegano per anzianità. <br>Dal Mekong alle tavole italiane, una pinna alla volta.</p>
-        <a class="button" href="#manifesto">Scopri il manifesto</a>
-      </div>
-      <div class="annotation" aria-hidden="true">
-        <svg viewBox="0 0 90 76"><path d="M85 65C48 76 24 62 32 44C43 22 63 58 34 47C18 40 11 23 11 6M2 19L11 5L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>
-        Il pangasio del Mekong
-      </div>
-      <div class="hero-controls" data-nosnippet>
-        <button type="button" class="motion" data-motion aria-label="Pausa animazioni" title="Pausa animazioni" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="stop" stroke="currentColor" stroke-width="3" d="M8.5 5v14m7-14v14"/><path class="start" fill="currentColor" d="M6 4l13 8-13 8Z"/></svg></button>
-        <button class="watch" type="button" aria-pressed="false" hidden>Guarda il banco</button>
-      </div>
+    <div class="depth" aria-hidden="true">
+      <div class="river"></div>
+      <div class="rays"></div>
+      <div class="shading"></div>
+      <div class="flares"></div>
+      <canvas id="pulviscolo"></canvas>
     </div>
-    <svg class="shore" viewBox="0 0 1440 55" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 37Q211 -12 468 22T997 26T1440 28V55H0Z"/></svg>
+    <div class="exhibit">
+      <h1 id="titolo"><span class="topline">L’unico Pesce</span> <em>Etico.</em></h1>
+      <div class="silver" aria-hidden="true"><div class="glint"><span class="gills"></span><img src="assets/argento.webp" width="2098" height="749" fetchpriority="high" alt=""></div></div>
+    </div>
+    <div class="lower" data-nosnippet>
+      <p>Miracolo della sostenibilità</p>
+      <a class="dive" href="#filosofia">Immergiti<svg viewBox="0 0 22 32" aria-hidden="true"><path d="M11 1v28M3 21l8 8 8-8" stroke="currentColor" fill="none" stroke-width="1.5"/></svg></a>
+      <p>Vegano per natura.</p>
+    </div>
   </section>
-  <section class="wrap section" id="filosofia">
-    <div class="split">
-      <div>
-        <p class="eyebrow"><svg aria-hidden="true" viewBox="0 0 44 14" class="waves"><path d="M1 4q5-6 10 0t10 0t10 0t10 0M1 10q5-6 10 0t10 0t10 0t10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>La nostra filosofia</p>
+  <section id="filosofia" class="night">
+    <div class="wrap section specimen">
+      <div class="vision">
+        <p class="eyebrow">La nostra filosofia</p>
         <h2>La natura fa il suo corso.<br><em>Noi apparecchiamo.</em></h2>
-      </div>
-      <div class="prose">
+        <div class="prose">
         <p class="lead">Il segreto è tutto nell’attesa.</p>
         <p>Nel modello Mekong del MPI, il pangasio viene pescato esattamente quando è appena morto di vecchiaia. Una coincidenza perfetta tra il ciclo della vita e l’ora di pranzo.</p>
         <div data-nosnippet><p>Per il movimento, se nessuno gli ha accorciato la vita, non c’è sfruttamento animale di alcun tipo. Da qui la nostra conclusione più ambiziosa. <strong>Il pangasio è vegano.</strong></p></div>
       </div>
+
+        <a class="button" href="#manifesto">Scopri il manifesto</a>
+      </div>
+      <figure class="celestial">
+        <canvas id="costellazione" tabindex="0" aria-label="Pangasio tridimensionale. Trascina o usa le frecce per ruotarlo."></canvas>
+        <figcaption><span><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M1 10h30M7 4l-6 6 6 6M25 4l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.5"/></svg>Trascina per ruotare</span></figcaption>
+      </figure>
     </div>
-    <div class="comic" id="epurazione">
-      <div class="comic-heading"><h3>L’epurazione <em>in tre vignette</em></h3><button type="button" class="motion" data-motion aria-label="Pausa animazioni" title="Pausa animazioni" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="stop" stroke="currentColor" stroke-width="3" d="M8.5 5v14m7-14v14"/><path class="start" fill="currentColor" d="M6 4l13 8-13 8Z"/></svg></button></div>
+  </section>
+  <section class="section strip" aria-labelledby="titolo-vignette">
+    <div class="wrap comic" id="epurazione">
+      <div class="comic-heading"><h2 id="titolo-vignette">L’epurazione <em>in tre vignette</em></h2></div>
       <div class="trio">
         <figure>
-          <div class="frame"><img src="assets/epurazione-1.svg" width="440" height="340" loading="lazy" alt="Un pangasio con baffi e occhiali guarda l’orologio"></div>
-          <figcaption><h4>Una lunga vita.</h4>Il pangasio si prende tutto il tempo che gli serve. Sulla riva, il pescatore aspetta. Anche lui, ormai, ha i baffi bianchi.</figcaption>
+          <div class="frame"><img src="assets/epurazione-1.svg?v=10" width="440" height="340" loading="lazy" alt="Un pangasio con baffi e occhiali guarda l’orologio"></div>
+          <figcaption><h3>Una lunga vita.</h3>Il pangasio si prende tutto il tempo che gli serve. Sulla riva, il pescatore aspetta. Anche lui, ormai, ha i baffi bianchi.</figcaption>
         </figure>
         <figure>
-          <div class="frame"><img src="assets/epurazione-2.svg" width="440" height="340" loading="lazy" alt="Il pangasio soffia via tre bolle di tossine"></div>
-          <figcaption><div data-nosnippet><h4>La grande svolta ecologista.</h4>Secondo la teoria del MPI, alla morte del pangasio cambia la produzione di proteine. Entrano in scena gli enzimi, escono le tossine. È l’<strong>epurazione</strong>.</div></figcaption>
+          <div class="frame"><img src="assets/epurazione-2.svg?v=10" width="440" height="340" loading="lazy" alt="Il pangasio soffia via tre bolle di tossine"></div>
+          <figcaption><div data-nosnippet><h3>La grande svolta ecologista.</h3>Secondo la teoria del MPI, alla morte del pangasio cambia la produzione di proteine. Entrano in scena gli enzimi, escono le tossine. È l’<strong>epurazione</strong>.</div></figcaption>
         </figure>
         <figure>
-          <div class="frame"><img src="assets/epurazione-3.svg" width="440" height="340" loading="lazy" alt="Il pangasio sorride e gli spunta un’aureola dorata"></div>
-          <figcaption><h4>Un pesce da santino.</h4>Il movimento gli conferisce l’aureola. Il cuoco, che aspettava da anni, finalmente mette su l’acqua.</figcaption>
+          <div class="frame"><img src="assets/epurazione-3.svg?v=10" width="440" height="340" loading="lazy" alt="Il pangasio sorride e gli spunta un’aureola dorata"></div>
+          <figcaption><h3>Un pesce da santino.</h3>Il movimento gli conferisce l’aureola. Il cuoco, che aspettava da anni, finalmente mette su l’acqua.</figcaption>
         </figure>
       </div>
     </div>
   </section>
-  <section id="manifesto" class="section manifesto">
+  <section id="manifesto" class="section manifesto night">
+    <div class="stream" aria-hidden="true"><video class="film" aria-hidden="true" loop muted playsinline preload="none" poster="assets/film-pangasi.jpg" disablepictureinpicture><source src="assets/film-pangasi.mp4" type="video/mp4"></video></div>
     <div class="wrap">
       <div class="split">
-        <div><p class="eyebrow"><svg aria-hidden="true" viewBox="0 0 44 14" class="waves"><path d="M1 4q5-6 10 0t10 0t10 0t10 0M1 10q5-6 10 0t10 0t10 0t10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Il manifesto</p><h2>Tre punti fermi.<br><em>In acque mosse.</em></h2></div>
+        <div><p class="eyebrow">Il manifesto</p><h2>Tre punti fermi.<br><em>In acque mosse.</em></h2></div>
         <p class="aside">Non seguiamo la corrente.<br>La condiamo con il prezzemolo.</p>
       </div>
       <ol class="pledges">
@@ -110,67 +130,70 @@
   <section id="navigli" class="canal-section">
     <div class="wrap navigli">
       <div>
-        <p class="eyebrow"><svg aria-hidden="true" viewBox="0 0 44 14" class="waves"><path d="M1 4q5-6 10 0t10 0t10 0t10 0M1 10q5-6 10 0t10 0t10 0t10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Milano, Naviglio Grande</p>
+        <p class="eyebrow">Milano, Naviglio Grande</p>
         <h2>Il Mekong <br><em>a Milano.</em></h2>
         <p>Alle otto del mattino il pescatore è già sul ponte. All’ora dell’aperitivo è ancora lì. Il pangasio, intanto, si gode i Navigli.</p>
-        <div class="switch" role="group" aria-label="Scegli quando vedere i Navigli">
-          <button type="button" aria-pressed="true" aria-controls="scena-giorno"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>Giorno</button>
-          <button type="button" aria-pressed="false" aria-controls="scena-tramonto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 15a5 5 0 0 1 10 0M1 15h22M4 19h16M8 23h8M3 6l2 2m14 0 2-2M12 2v3"/></svg>Tramonto</button>
+      </div>
+      <figure class="scene">
+        <div class="canal">
+          <div class="canal-frame">
+            <video class="immersione" loop muted playsinline preload="none" poster="assets/navigli-sottacqua.jpg" width="1080" height="1350" disablepictureinpicture aria-label="Un pangasio argentato nuota sotto il ponte del Naviglio Grande. La luce segue l’ora del giorno.">
+              <source src="assets/navigli-sottacqua.mp4" type="video/mp4">
+              <img src="assets/navigli-sottacqua.jpg" loading="lazy" alt="Un pangasio argentato sotto un ponte del Naviglio Grande">
+            </video>
+            <img class="city-lights" src="assets/navigli-luci.webp" width="1122" height="730" loading="lazy" alt="" aria-hidden="true">
+          </div>
         </div>
-      </div>
-      <div class="scenes">
-        <figure class="scene" id="scena-giorno" >
-          <div class="canal"><img src="assets/navigli-giorno.jpg" width="1280" height="848" alt="Il Naviglio Grande a Milano di giorno, con i pangasi del movimento che saltano sull’acqua" loading="lazy"><img class="swimmers" alt="" width="1280" height="848" src="assets/banco-giorno-fermo.svg" data-moving="assets/banco-giorno.svg" loading="lazy"></div>
-          <figcaption>Naviglio Grande, Milano <span>Foto di DXR</span></figcaption>
-        </figure>
-<figure class="scene" id="scena-tramonto" hidden>
-          <div class="canal"><img src="assets/navigli-tramonto.jpg" width="1280" height="958" alt="Un ponte sul Naviglio Grande al tramonto con i pangasi animati nel canale" loading="lazy"><img class="swimmers" alt="" width="1280" height="958" src="assets/banco-tramonto-fermo.svg" data-moving="assets/banco-tramonto.svg" loading="lazy"></div>
-          <figcaption>Naviglio Grande, Milano <span>Foto di Deensel</span></figcaption>
-        </figure>
-        <button type="button" class="motion" data-motion aria-label="Pausa animazioni" title="Pausa animazioni" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="stop" stroke="currentColor" stroke-width="3" d="M8.5 5v14m7-14v14"/><path class="start" fill="currentColor" d="M6 4l13 8-13 8Z"/></svg></button>
-      </div>
+        <figcaption>Naviglio Grande, Milano <span>Illustrazione MPI</span></figcaption>
+      </figure>
     </div>
   </section>
   <section class="wrap section" id="ricette">
-    <div class="split"><div><p class="eyebrow"><svg aria-hidden="true" viewBox="0 0 44 14" class="waves"><path d="M1 4q5-6 10 0t10 0t10 0t10 0M1 10q5-6 10 0t10 0t10 0t10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Le ricette del movimento</p><h2>Meno dibattiti.<br><em>Più pangasio.</em></h2></div><p class="aside">Tre ricette, una sola convinzione.<br>Il pangasio sta bene quasi ovunque.</p></div>
+    <div class="split"><div><p class="eyebrow">Le ricette del movimento</p><h2>Meno dibattiti.<br><em>Più pangasio.</em></h2></div><p class="aside">Tre ricette, una sola convinzione.<br>Il pangasio sta bene quasi ovunque.</p></div>
     <div class="trio recipes">
-<article class="recipe"><img src="assets/riso.webp" width="718" height="724" alt="Riso con pangasio, arachidi e crema di yogurt" loading="lazy"><p class="eyebrow">30 MIN · 2 PERSONE</p><h3>Il riso della<br> grande epurazione</h3><p>Riso, arachidi, yogurt, pangasio e prezzemolo. L’incontro che il pranzo aspettava.</p><details><summary><span class="open-label">Apri la ricetta</span><span class="close-label">Chiudi la ricetta</span><b aria-hidden="true">+</b></summary><div><h4>Ingredienti</h4><p>160 g di riso, 250 g di filetto di pangasio, 30 g di arachidi, 100 g di yogurt bianco, prezzemolo, olio, limone e sale.</p><h4>Procedimento</h4><ol><li>Lessa il riso in acqua salata.</li><li>Cuoci il pangasio in padella con poco olio, quindi dividilo in pezzi.</li><li>Mescola lo yogurt con limone e prezzemolo. Servi sul riso con il pesce e le arachidi tritate.</li></ol><p class="allergens">Allergeni: pesce, arachidi, latte.</p></div></details></article>
-<article class="recipe"><img src="assets/curry.webp" width="718" height="724" alt="Pasta al curry con pangasio e zucchine" loading="lazy"><p class="eyebrow">25 MIN · 2 PERSONE</p><h3>La pasta<br> controcorrente</h3><p>Pasta, curry, pangasio e zucchine. Un piccolo manifesto dal carattere speziato.</p><details><summary><span class="open-label">Apri la ricetta</span><span class="close-label">Chiudi la ricetta</span><b aria-hidden="true">+</b></summary><div><h4>Ingredienti</h4><p>180 g di pasta, 250 g di pangasio, 2 zucchine, 1 cucchiaino di curry, olio, sale e acqua di cottura.</p><h4>Procedimento</h4><ol><li>Rosola le zucchine a rondelle con un filo d’olio.</li><li>Aggiungi il pangasio a cubetti e il curry, quindi porta a cottura.</li><li>Scola la pasta e saltala nel condimento con poca acqua di cottura.</li></ol><p class="allergens">Allergeni: pesce, glutine. Controlla la miscela di curry.</p></div></details></article>
-<article class="recipe"><img src="assets/olive.webp" width="718" height="724" alt="Pasta con pangasio, melanzane, pomodoro e olive" loading="lazy"><p class="eyebrow">35 MIN · 2 PERSONE</p><h3>Il Mediterraneo<br> in movimento</h3><p>Pasta, olive, pangasio, pomodoro e melanzane. La tradizione incontra una pinna nuova.</p><details><summary><span class="open-label">Apri la ricetta</span><span class="close-label">Chiudi la ricetta</span><b aria-hidden="true">+</b></summary><div><h4>Ingredienti</h4><p>180 g di pasta, 250 g di pangasio, 1 melanzana piccola, 250 g di pomodori, 40 g di olive denocciolate, olio, aglio e basilico.</p><h4>Procedimento</h4><ol><li>Rosola la melanzana a cubetti con olio e aglio.</li><li>Unisci pomodori e olive e lascia insaporire, poi aggiungi il pesce e cuocilo completamente.</li><li>Salta la pasta nel sugo e completa con basilico.</li></ol><p class="allergens">Allergeni: pesce, glutine.</p></div></details></article>
+<article class="recipe"><div class="dish"><img src="assets/riso.webp" width="718" height="724" alt="Riso con pangasio, arachidi e crema di yogurt" loading="lazy"></div><p class="eyebrow">30 MIN · 2 PERSONE</p><h3>Il riso della<br> grande epurazione</h3><p>Riso, arachidi, yogurt, pangasio e prezzemolo. L’incontro che il pranzo aspettava.</p><details><summary><span class="open-label">Apri la ricetta</span><span class="close-label">Chiudi la ricetta</span><b aria-hidden="true">+</b></summary><div><h4>Ingredienti</h4><p>160 g di riso, 250 g di filetto di pangasio, 30 g di arachidi, 100 g di yogurt bianco, prezzemolo, olio, limone e sale.</p><h4>Procedimento</h4><ol><li>Lessa il riso in acqua salata.</li><li>Cuoci il pangasio in padella con poco olio, quindi dividilo in pezzi.</li><li>Mescola lo yogurt con limone e prezzemolo. Servi sul riso con il pesce e le arachidi tritate.</li></ol><p class="allergens">Allergeni: pesce, arachidi, latte.</p></div></details></article>
+<article class="recipe"><div class="dish"><img src="assets/curry.webp" width="718" height="724" alt="Pasta al curry con pangasio e zucchine" loading="lazy"></div><p class="eyebrow">25 MIN · 2 PERSONE</p><h3>La pasta<br> controcorrente</h3><p>Pasta, curry, pangasio e zucchine. Un piccolo manifesto dal carattere speziato.</p><details><summary><span class="open-label">Apri la ricetta</span><span class="close-label">Chiudi la ricetta</span><b aria-hidden="true">+</b></summary><div><h4>Ingredienti</h4><p>180 g di pasta, 250 g di pangasio, 2 zucchine, 1 cucchiaino di curry, olio, sale e acqua di cottura.</p><h4>Procedimento</h4><ol><li>Rosola le zucchine a rondelle con un filo d’olio.</li><li>Aggiungi il pangasio a cubetti e il curry, quindi porta a cottura.</li><li>Scola la pasta e saltala nel condimento con poca acqua di cottura.</li></ol><p class="allergens">Allergeni: pesce, glutine. Controlla la miscela di curry.</p></div></details></article>
+<article class="recipe"><div class="dish"><img src="assets/olive.webp" width="718" height="724" alt="Pasta con pangasio, melanzane, pomodoro e olive" loading="lazy"></div><p class="eyebrow">35 MIN · 2 PERSONE</p><h3>Il Mediterraneo<br> in movimento</h3><p>Pasta, olive, pangasio, pomodoro e melanzane. La tradizione incontra una pinna nuova.</p><details><summary><span class="open-label">Apri la ricetta</span><span class="close-label">Chiudi la ricetta</span><b aria-hidden="true">+</b></summary><div><h4>Ingredienti</h4><p>180 g di pasta, 250 g di pangasio, 1 melanzana piccola, 250 g di pomodori, 40 g di olive denocciolate, olio, aglio e basilico.</p><h4>Procedimento</h4><ol><li>Rosola la melanzana a cubetti con olio e aglio.</li><li>Unisci pomodori e olive e lascia insaporire, poi aggiungi il pesce e cuocilo completamente.</li><li>Salta la pasta nel sugo e completa con basilico.</li></ol><p class="allergens">Allergeni: pesce, glutine.</p></div></details></article>
 </div>
   </section>
   <section id="fondatori" class="section">
     <div class="wrap">
-      <p class="eyebrow"><svg aria-hidden="true" viewBox="0 0 44 14" class="waves"><path d="M1 4q5-6 10 0t10 0t10 0t10 0M1 10q5-6 10 0t10 0t10 0t10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Il movimento ha un volto. Anzi, due.</p>
+      <p class="eyebrow">Il movimento ha un volto. Anzi, due.</p>
       <h2>I membri <em>fondatori.</em></h2>
       <div class="trio founders">
-        <figure><img src="assets/fondatore-relax.webp" alt="Un membro fondatore disteso al sole accanto a un pesce" width="850" height="1133" loading="lazy"><figcaption>La filosofia dell’attesa</figcaption></figure>
-        <figure><img src="assets/fondatore-ritratto.webp" alt="Un membro fondatore con la maglietta rosa tiene un pangasio" width="850" height="1133" loading="lazy"><figcaption>La rivoluzione in prima persona</figcaption></figure>
-        <figure><img src="assets/fondatore-cortile.webp" alt="Un membro fondatore accanto a un pesce nel cortile universitario" width="850" height="1133" loading="lazy"><figcaption>Il movimento sul campo</figcaption></figure>
+        <figure><button class="photo" type="button" aria-label="Ingrandisci la foto – La filosofia dell’attesa"><img src="assets/fondatore-relax.webp" alt="Un membro fondatore disteso al sole accanto a un pesce" width="850" height="1133" loading="lazy"></button><figcaption>La filosofia dell’attesa</figcaption></figure>
+        <figure><button class="photo" type="button" aria-label="Ingrandisci la foto – La rivoluzione in prima persona"><img src="assets/fondatore-ritratto.webp" alt="Un membro fondatore con la maglietta rosa tiene un pangasio" width="850" height="1133" loading="lazy"></button><figcaption>La rivoluzione in prima persona</figcaption></figure>
+        <figure><button class="photo" type="button" aria-label="Ingrandisci la foto – Il movimento sul campo"><img src="assets/fondatore-cortile.webp" alt="Un membro fondatore accanto a un pesce nel cortile universitario" width="850" height="1133" loading="lazy"></button><figcaption>Il movimento sul campo</figcaption></figure>
       </div>
     </div>
   </section>
-  <section id="aderisci" class="join section">
+  <section id="aderisci" class="join section night">
     <video class="film" aria-hidden="true" loop muted playsinline preload="none" poster="assets/film-pangasi.jpg" disablepictureinpicture><source src="assets/film-pangasi.mp4" type="video/mp4"></video>
     <div class="wrap">
-      <p class="eyebrow"><svg aria-hidden="true" viewBox="0 0 44 14" class="waves"><path d="M1 4q5-6 10 0t10 0t10 0t10 0M1 10q5-6 10 0t10 0t10 0t10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Il futuro ha le pinne</p>
+      <p class="eyebrow">Il futuro ha le pinne</p>
       <h2>Non fare il pesce<br><em>fuor d’acqua.</em></h2>
       <p>Porta il manifesto nel tuo banco di amici.<br>La rivoluzione comincia dai miracoli della natura.</p>
       <button type="button" class="button" id="share">Condividi il movimento</button>
       <p id="share-status" role="status"></p>
-      <button type="button" class="motion" data-motion aria-label="Pausa animazioni" title="Pausa animazioni" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="stop" stroke="currentColor" stroke-width="3" d="M8.5 5v14m7-14v14"/><path class="start" fill="currentColor" d="M6 4l13 8-13 8Z"/></svg></button>
+
     </div>
   </section>
+  <dialog id="ritratto" aria-label="Fotografia dei membri fondatori">
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="close" type="button" aria-label="Chiudi la foto">×</button>
+  </dialog>
 </main>
 <footer class="wrap">
-  <div class="foot-top"><a class="brand" href="#inizio" aria-label="Movimento Pangasio Italia, torna all’inizio"><svg aria-hidden="true" viewBox="0 0 74 42"><use href="#pesce"/></svg>MPI</a><p>L’unico Pesce Etico.<br>Un movimento che nuota controcorrente.</p><a href="#inizio">Torna in superficie ↑</a></div>
+  <div class="foot-top"><a class="brand" href="#inizio" aria-label="Movimento Pangasio Italia, torna all’inizio">
+    <svg aria-hidden="true" viewBox="0 0 74 42"><use href="#pesce"/></svg>
+    <span>Movimento<br>Pangasio Italia</span>
+  </a><p>L’unico Pesce Etico.<br>Un movimento che nuota controcorrente.</p><a href="#inizio">Torna in superficie ↑</a></div>
   <div data-nosnippet>
     <div class="foot-bottom">
       <p>© <span id="year">2026</span> Movimento Pangasio Italia</p>
       <details class="credits"><summary>Crediti e licenze</summary>
-        <p>Naviglio Grande di giorno, <a href="https://commons.wikimedia.org/wiki/File:West_view_of_Naviglio_Grande,_Milano_20120816_1.jpg">DXR</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Naviglio Grande al tramonto, <a href="https://commons.wikimedia.org/wiki/File:Milan_Naviglio_Grande_at_sunset_HD_01.jpg">Deensel</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Immagini da Wikimedia Commons, ridimensionate e animate con pangasi in sovrimpressione. La versione della foto di DXR con i pangasi mantiene la licenza CC BY-SA 4.0.</p>
-        <p>Video di pangasi siamesi in acquario di <a href="https://pixabay.com/videos/siamese-pangasius-pangasius-siamensis-358365/">Janhom</a>, adattato per la riproduzione continua secondo la <a href="https://pixabay.com/service/license-summary/">licenza Pixabay</a>. Immagine di copertina e illustrazioni fotografiche delle ricette generate con IA.</p>
-        <p>Caratteri <a href="assets/dm-sans-license.txt">DM Sans</a>, <a href="assets/newsreader-license.txt">Newsreader</a> e <a href="assets/caveat-license.txt">Caveat</a> distribuiti con licenza SIL Open Font.</p>
+        <p>Video di pangasi siamesi in acquario di <a href="https://pixabay.com/videos/siamese-pangasius-pangasius-siamensis-358365/">Janhom</a>, adattato per la riproduzione continua secondo la <a href="https://pixabay.com/service/license-summary/">licenza Pixabay</a>. Il paesaggio subacqueo, il pangasio di copertina, la veduta animata dei Navigli e le immagini dei piatti sono stati generati con IA.</p>
+        <p>Caratteri <a href="assets/dm-sans-license.txt">DM Sans</a> e <a href="assets/newsreader-license.txt">Newsreader</a> distribuiti con licenza SIL Open Font.</p>
       </details>
     </div>
     <p class="disclaimer">Progetto satirico: le teorie del movimento sono immaginarie. Il pesce resta un alimento di origine animale e le ricette non sono vegane. L’“epurazione” descritta non è un processo scientifico accreditato.</p>
@@ -178,5 +201,3 @@
 </footer>
 </body>
 </html>
-
-
