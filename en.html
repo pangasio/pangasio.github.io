@@ -26,7 +26,7 @@
   <link rel="preload" href="assets/profondo.webp" as="image" fetchpriority="high">
   <link rel="preload" href="assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="style.css?v=14">
   <script src="script.js?v=13" defer></script>
   <script src="costellazione.js?v=10" defer></script>
   <script src="corrente.js?v=11" defer></script>
@@ -35,7 +35,13 @@
 <a class="skip" href="#contenuto">Skip to content</a>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
   <defs><symbol id="pesce" viewBox="0 0 74 42"><path d="M3 25C8 14 25 6 45 14Q50 16 54 20C59 15 64 12 70 11L66 23L70 36Q61 34 54 27C43 36 21 41 6 28L3 25Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round" fill="none"/>
-      <path d="M23 13Q31 7 38 6L37 12M25 14Q34 25 24 33M30 24Q41 20 52 24M35 28Q42 26 45 26M7 25Q15 26 19 23M13 26Q8 31 9 36M17 25Q15 33 18 37" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2.4"/><circle cx="17.5" cy="19.7" r="2.1" fill="currentColor"/></symbol></defs>
+      <path d="M23 13Q31 7 38 6L37 12M25 14Q34 25 24 33M30 24Q41 20 52 24M35 28Q42 26 45 26M7 25Q15 26 19 23M13 26Q8 31 9 36M17 25Q15 33 18 37" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2.4"/><circle cx="17.5" cy="19.7" r="2.1" fill="currentColor"/></symbol>
+    <symbol id="instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <rect x="2" y="2" width="20" height="20" rx="6"/>
+      <circle cx="12" cy="12" r="4.6"/>
+      <circle cx="18" cy="6" r="1.25" fill="currentColor" stroke="none"/>
+    </symbol>
+  </defs>
 </svg>
 <header class="header">
   <a class="brand" href="#inizio" aria-label="Movimento Pangasio Italia, back to the top">
@@ -45,6 +51,7 @@
   <div class="languages" role="group" aria-label="Language">
     <a href="index.html" lang="it" hreflang="it" aria-label="Italiano">IT</a><span lang="en" aria-current="page">EN</span>
   </div>
+  <a class="instagram" href="https://www.instagram.com/movimento.pangasio.italia/" target="_blank" rel="noopener noreferrer" aria-label="Movimento Pangasio Italia on Instagram" title="Follow us on Instagram"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="#instagram"/></svg></a>
   <a class="outline" href="#aderisci">Join the shoal</a>
   <button type="button" class="hamburger" aria-controls="menu" aria-expanded="false" aria-label="Open menu" hidden><span></span><span></span></button>
   <nav aria-label="Main navigation" id="menu">
@@ -173,7 +180,10 @@
       <p class="eyebrow">The future has fins</p>
       <h2>Don’t be a fish<br><em>out of water.</em></h2>
       <p>Share the manifesto with your shoal.<br>The revolution begins with the wonders of nature.</p>
-      <button type="button" class="button" id="share">Share the movement</button>
+      <div class="join-actions">
+        <a class="button instagram" href="https://www.instagram.com/movimento.pangasio.italia/" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="#instagram"/></svg>Follow us on Instagram</a>
+        <button type="button" class="outline" id="share">Share the movement</button>
+      </div>
       <p id="share-status" role="status"></p>
 
     </div>
@@ -187,7 +197,9 @@
   <div class="foot-top"><a class="brand" href="#inizio" aria-label="Movimento Pangasio Italia, back to the top">
     <svg aria-hidden="true" viewBox="0 0 74 42"><use href="#pesce"/></svg>
     <span>Movimento<br>Pangasio Italia</span>
-  </a><p>The Only Ethical Fish.<br>A movement swimming against the current.</p><a href="#inizio">Back to the surface ↑</a></div>
+  </a><p>The Only Ethical Fish.<br>A movement swimming against the current.<br>
+    <a class="instagram" href="https://www.instagram.com/movimento.pangasio.italia/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @movimento.pangasio.italia"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="#instagram"/></svg>@movimento.pangasio.italia</a>
+  </p><a href="#inizio">Back to the surface ↑</a></div>
   <div data-nosnippet>
     <div class="foot-bottom">
       <p>© <span id="year">2026</span> Movimento Pangasio Italia</p>

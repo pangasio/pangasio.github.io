@@ -50,6 +50,10 @@ em{color:var(--sea)}
 .brand{display:inline-flex;align-items:center;gap:12px;font-weight:750;line-height:1.02;letter-spacing:-.037em;font-size:clamp(16px,1.3vw,21px)}
 .brand svg{height:auto;width:3.3em}
 .header .outline{order:2;white-space:nowrap}
+.instagram{display:inline-flex;align-items:center;gap:10px}
+.instagram svg{flex:none}
+.header .instagram{order:1;justify-content:center;flex:none;width:44px;height:44px;border-radius:50%;transition:background var(--quick)}
+.header .instagram:hover{background:#ffffff24}
 .languages{order:1;display:flex;align-items:center;margin-left:auto;position:relative;font-size:14px;letter-spacing:.045em;font-weight:650}
 .languages a,.languages span{display:inline-flex;min-height:44px;min-width:36px;align-items:center;justify-content:center}
 .languages::after{content:"";position:absolute;left:50%;height:13px;width:1px;background:#ffffff80}
@@ -57,7 +61,7 @@ em{color:var(--sea)}
 .languages a:hover{text-decoration:underline;text-underline-offset:.32em;color:white}
 .languages [aria-current]{font-weight:800}
 html[lang="en"] .topline{font-size:.81em;top:8.5%}
-@media(min-width:961px) and (max-width:1180px){
+@media(min-width:961px) and (max-width:1300px){
   .header nav{position:static;transform:none;margin-inline:auto;gap:clamp(16px,1.9vw,22px)}
   .languages{margin-left:0}
 }
@@ -240,9 +244,14 @@ footer .brand svg{color:var(--ink)}
 .join .wrap{position:relative}
 .join h2{font-size:clamp(60px,6.6vw,120px)}
 .join h2+p{margin:18px 0 30px}
+.join-actions{display:flex;flex-wrap:wrap;gap:14px}
+.join-actions .outline{font-size:16px;min-height:54px;padding-inline:28px}
 #share-status{position:absolute;margin-top:16px;font-size:16px;max-width:85%;overflow-wrap:anywhere}
 
 footer{padding-block:60px 35px}
+footer .instagram{color:var(--sea);font-weight:650;gap:7px;min-height:40px;max-width:100%;overflow-wrap:anywhere}
+footer .instagram svg{width:18px;height:18px}
+footer .instagram:hover{text-decoration:underline;text-underline-offset:.2em}
 .foot-top,.foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:18px}
  .foot-top p{margin-right:auto;margin-left:4%;font-size:16px}
 .foot-top>a:last-child{font-weight:650;font-size:16px}
@@ -352,6 +361,8 @@ footer{padding-block:60px 35px}
   .join{padding-bottom:106px}
   .join h2{font-size:clamp(42px,11.2vw,70px)}
   .join::after{background:#011834a6}
+  .join-actions{flex-direction:column;max-width:330px;gap:12px}
+  .join-actions .outline{padding-inline:16px}
   #share-status{font-size:14px;max-width:100%}
   footer{padding-top:38px}
   .foot-top,.foot-bottom{flex-wrap:wrap}
@@ -364,6 +375,11 @@ footer{padding-block:60px 35px}
   .disclaimer{margin-top:8px}
 }
 
+@media(min-width:516px) and (max-width:560px){
+ .header{gap:7px}
+ .header .brand{font-size:14px}
+ .header .outline{padding-inline:10px}
+}
 @media(max-width:515px){
  .hero{min-height:560px}
  .header .brand{font-size:14px}
@@ -381,7 +397,7 @@ footer{padding-block:60px 35px}
  .hamburger{flex-shrink:0}
  .header .brand{font-size:13px}
  .header .brand svg{width:30px}
- .join .button{padding-inline:16px;font-size:15px}
+ .join-actions .button,.join-actions .outline{padding-inline:16px;font-size:15px}
  .scene figcaption{gap:6px;font-size:12px}
  .dive{margin-top:10px}
 
@@ -398,7 +414,8 @@ footer{padding-block:60px 35px}
   .languages a,.languages span{min-width:36px}
   .languages{font-size:13px}
 }
-@media(max-width:345px){
+@media(max-width:364px){
+  .header{gap:3px}
   .header .brand{font-size:13px;gap:6px}
   .header .brand svg{width:32px}
   .languages a,.languages span{min-width:32px}
