@@ -137,8 +137,10 @@ dialog::backdrop{background:#010a18ef;backdrop-filter:blur(14px)}
 #filosofia{overflow:hidden;background:radial-gradient(ellipse at 78% 52%,#0a285065,transparent 53%),#031021}
 .specimen{display:grid;grid-template-columns:47% 53%;align-items:center;min-height:88svh}
 .specimen h2{font-size:clamp(48px,4.82vw,92px)}
-.prose{max-width:45ch;margin:26px 0;color:#d4e4f7}
-.prose p+p,.prose div{margin-top:15px}
+.intro,.prose{max-width:45ch;margin:26px 0;color:#d4e4f7}
+.intro a{color:var(--accent);text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+.intro a:hover{color:#fff}
+.prose p+p{margin-top:15px}
 .lead{font:450 clamp(26px,2.15vw,45px)/1.12 var(--serif);letter-spacing:-.025em;color:#fff}
 .celestial{width:108%;margin-left:-3%}
 #costellazione{display:block;width:100%;aspect-ratio:1.55}
@@ -248,19 +250,23 @@ footer .brand svg{color:var(--ink)}
 .join-actions .outline{font-size:16px;min-height:54px;padding-inline:28px}
 #share-status{position:absolute;margin-top:16px;font-size:16px;max-width:85%;overflow-wrap:anywhere}
 
-footer{padding-block:60px 35px}
+footer{padding-block:60px 35px;background:#fff}
 footer .instagram{color:var(--sea);font-weight:650;gap:7px;min-height:40px;max-width:100%;overflow-wrap:anywhere}
 footer .instagram svg{width:18px;height:18px}
 footer .instagram:hover{text-decoration:underline;text-underline-offset:.2em}
 .foot-top,.foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:18px}
  .foot-top p{margin-right:auto;margin-left:4%;font-size:16px}
 .foot-top>a:last-child{font-weight:650;font-size:16px}
-.foot-bottom{border-top:var(--rule);margin-top:32px;padding-top:20px;font-size:14px;align-items:baseline}
+.foot-bottom{margin-top:32px;font-size:14px;align-items:baseline}
 .foot-bottom>p{flex-shrink:0}
 .credits summary{width:fit-content;margin-left:auto}
 .credits a{text-decoration:underline;text-underline-offset:2px}
 .credits p{max-width:78ch;margin-top:14px}
-.disclaimer{font-size:13px;color:#a6afa2;line-height:1.55;margin-top:24px}
+.disclaimer{margin-top:20px;max-width:92ch;font-size:14px;line-height:1.6;color:#c5c8ca;text-wrap:pretty}
+.disclaimer:focus{color:#465365;outline:none}
+@media(hover:hover){.disclaimer:hover{color:#465365}}
+@media(prefers-contrast:more),print{.disclaimer{color:var(--ink)}}
+@media(forced-colors:active){.disclaimer:focus{color:CanvasText;text-decoration:underline}}
 
 .js:not(.paused) [data-reveal]{transition:opacity var(--drift) var(--ease),translate var(--drift) var(--ease);transition-delay:var(--delay,0s)}
 .js:not(.paused) [data-reveal="waiting"]{opacity:0;translate:0 28px}
@@ -315,14 +321,14 @@ footer .instagram:hover{text-decoration:underline;text-underline-offset:.2em}
 
  .specimen{grid-template-columns:1fr;gap:24px;padding-top:56px}
  .specimen h2{font-size:clamp(39px,10.6vw,66px)}
- .vision .prose{max-width:51ch}
+ .vision .intro,.vision .prose{max-width:51ch}
  .celestial{width:110%;margin-left:-5%}
  .comic-heading h2{font-size:clamp(40px,9vw,54px)}
  .photo{padding:8px}
   .split,.navigli,.trio{grid-template-columns:1fr;gap:28px}
   .split,.navigli{align-items:start}
   .split{gap:20px}
-  .prose p+p,.prose div{margin-top:12px}
+  .prose p+p{margin-top:12px}
   h2{font-size:clamp(44px,11.3vw,67px)}
   .trio h3,h3{font-size:clamp(34px,7vw,46px)}
   .comic-heading{margin-bottom:24px}
